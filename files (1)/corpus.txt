@@ -1,0 +1,61 @@
+Artificial intelligence is changing the way we work and learn.
+Machine learning models learn patterns from large amounts of data.
+A language model predicts the next word in a sentence.
+Tokenization is the first step in processing text for a language model.
+Computers cannot read words directly, so text is converted into numbers.
+Deep learning uses neural networks with many layers.
+The transformer architecture changed natural language processing.
+Attention helps a model focus on the most relevant words.
+Large language models are trained on books, websites and code.
+Prompt engineering is the skill of writing clear instructions for a model.
+A good prompt gives context, a task and a format for the answer.
+Students can use AI tools to summarize long articles quickly.
+Developers use code assistants to write and debug programs.
+Training a model needs a lot of computing power and data.
+Fine tuning adapts a pretrained model to a specific task.
+The model generated a short story about a robot who loves painting.
+Chennai is a busy city on the coast of southern India.
+The monsoon rain filled the streets and the children played outside.
+She wrote a function to check whether a word is a palindrome.
+Python is a popular programming language for data science.
+Unhappy users often leave reviews that are unexpectedly useful.
+The unbelievably fast car passed the slow truck on the highway.
+Preprocessing, tokenizing and embedding are common steps in a pipeline.
+Subword tokenization splits rare words into smaller meaningful pieces.
+Common words stay whole, while uncommon words are broken apart.
+The vocabulary size controls how many unique tokens a tokenizer can use.
+A small vocabulary creates longer sequences of tokens.
+A large vocabulary creates shorter sequences but needs more memory.
+Byte pair encoding merges the most frequent pair of symbols again and again.
+WordPiece chooses merges that increase the likelihood of the training data.
+SentencePiece treats text as a raw stream and does not need spaces to split words.
+Different tokenizers can split the same sentence in different ways.
+Token counts affect the cost and speed of using a language model.
+Models have a context window that limits how many tokens they can read.
+The teacher explained the lesson in simple words and short sentences.
+Please summarize this report and list three action items.
+The weather is warm today, but it may rain in the evening.
+He walked to the market to buy vegetables, fruits and fresh bread.
+Reading regularly improves vocabulary and writing skills.
+Our team is building a chatbot that answers questions about courses.
+The chatbot should be polite, helpful and accurate.
+Evaluation shows how well a model performs on new examples.
+Overfitting happens when a model memorizes the training data.
+Good datasets are clean, balanced and well labeled.
+Researchers publish papers to share new ideas about learning systems.
+The internship project will use a language model to solve a small problem.
+Beginners should start with simple examples and build step by step.
+Version control with Git helps teams track changes in their code.
+Uploading the project to GitHub makes it easy to share with others.
+Documentation explains what the code does and how to run it.
+A clear README helps reviewers understand the project quickly.
+Reasoning step by step often leads to better answers on math problems.
+The model answered correctly after thinking through each step.
+Generative AI can write text, create images and compose music.
+Ethical use of AI requires care about privacy, bias and safety.
+Data privacy matters when working with personal information.
+Translation systems convert text from one language to another.
+Search engines use language understanding to rank useful results.
+Speech recognition turns spoken words into written text.
+Recommendation systems suggest movies, songs and products to users.
+The quick brown fox jumps over the lazy dog.

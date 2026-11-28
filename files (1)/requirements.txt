@@ -1,0 +1,7 @@
+tokenizers
+sentencepiece
+pandas
+matplotlib
+jupyter
+google-generativeai
+python-dotenv
